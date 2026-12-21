@@ -115,4 +115,22 @@ $("#next").addEventListener("click",()=>showWeek(current+1,true));
 $("#topBtn").addEventListener("click",()=>document.querySelector(".hero").scrollIntoView({behavior:"smooth"}));
 renderWeeks();showWeek(0);updateProgress();
 </script>
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register(
+      "/ejj-wrestle-ups/service-worker.js",
+      { scope: "/ejj-wrestle-ups/" }
+    )
+    .then(registration => {
+      console.log("EJJ PWA activa:", registration.scope);
+    })
+    .catch(error => {
+      console.error("Error EJJ PWA:", error);
+    });
+  });
+}
+</script>
+</body>
+</html>
 </body></html>
