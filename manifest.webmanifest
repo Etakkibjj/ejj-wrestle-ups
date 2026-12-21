@@ -1,9 +1,29 @@
+
 {
-  "name": "EJJ — Half Guard Wrestle Ups",
+  "id": "/ejj-wrestle-ups/",
+  "name": "EJJ - Half Guard Wrestle Ups",
   "short_name": "EJJ Wrestle Ups",
-  "start_url": "./",
+  "description": "Guía móvil de entrenamiento EJJ No-Gi",
+  "lang": "es-AR",
+  "start_url": "/ejj-wrestle-ups/",
+  "scope": "/ejj-wrestle-ups/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#121212",
   "theme_color": "#121212",
-  "description": "Guía móvil EJJ No-Gi"
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/ejj-wrestle-ups/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/ejj-wrestle-ups/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
